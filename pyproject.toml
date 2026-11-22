@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlkit"
+version = "0.3.0"
+description = "Reusable ML preprocessing, model, tuning and evaluation helpers for practice"
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas", "scikit-learn"]
+
+[tool.setuptools]
+packages = ["mlkit"]
+
+[tool.setuptools.package-data]
+mlkit = ["CHEATSHEET.md"]
